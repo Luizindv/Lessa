@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Lessa Tecnologia - Luiz Gustavo Magalhães Pereira">
+  <meta name="description" content="Lessa Tecnologia - Consultoria, suporte técnico e desenvolvimento de sites em Presidente Prudente">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessa Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="imagens/icone.png">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const reveals = document.querySelectorAll(".reveal");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+          observer.unobserve(entry.target); // anima só uma vez
+        }
+      });
+    },
+    {
+      threshold: 0.15,
+    }
+  );
+
+  reveals.forEach((el) => observer.observe(el));
+});
+</script>
+
+
+
+<body>
+  <div id="home"></div>
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+  <img src="imagens/logo.png" alt="Lessa Tecnologia" class="logo-img">
+
+</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#quem-sou">Quem somos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <img src="imagens/backg.jpg" alt="Lessa Tecnologia" class="hero-img">
+            <div class="hero-text">
+                 <div class="hero-content reveal">
+                    <img src="imagens/logobackg.png" alt="Lessa Tecnologia" class="logob-img">
+                    <p>Consultoria e assistência técnica em informática. </p>
+                    <a href="#servicos" class="btn">Veja mais</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quem Sou Eu -->
+    <section id="quem-sou" class="section bg-darker">
+
+       <hr class="linha-secao">
+
+  <div class="quem-sou-container">
+    
+    <!-- TEXTO -->
+    <div class="quem-sou-texto reveal">
+        <h2>Quem somos</h2>
+       <p>
+A <strong>Lessa Tecnologia</strong> foi fundada em <strong>2012</strong> na cidade de
+<strong>Presidente Prudente</strong>, com o objetivo de oferecer soluções em tecnologia
+voltadas para qualidade, segurança e eficiência.
+
+Fundada por <strong>Wexesley Lessa</strong>, a empresa nasceu da paixão por inovação e do
+compromisso em ajudar pessoas e empresas a resolverem problemas tecnológicos de forma
+prática e confiável.
+
+Atuamos com desenvolvimento de soluções digitais, consultoria em TI e suporte técnico,
+sempre focados em entregar resultados que realmente façam a diferença para nossos clientes.
+</p>
+<br>
+<p><em>Tecnologia feita para simplificar, otimizar e impulsionar resultados.</em></p>
+</div>
+
+<!-- IMAGEM -->
+    <div class="quem-sou-imagem reveal">
+      <img src="imagens/loja.jpg" alt="Lessa Tecnologia - Loja">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="section bg-darker">
+
+      <hr class="linha-secao">
+        <h2 class="reveal">Nossos Serviços</h2>
+        <div class="servicos-container">
+    <a href="servicos/desenvolvimento.html" class="card-link">
+  <div class="card desenvolvimento reveal">
+    <h3>Desenvolvimento Web</h3>
+    <p>Criação de sites modernos, responsivos e otimizados para o seu negócio.</p>
+  </div>
+</a>
+  <a href="servicos/suporte.html" class="card-link">
+    <div class="card suporte reveal">
+        <h3>Suporte Técnico</h3>
+        <p>Atendimento especializado para solucionar problemas e otimizar sistemas.</p>
+    </div>
+    </a>
+  <a href="servicos/consultoria.html" class="card-link">
+    <div class="card consultoria reveal">
+        <h3>Consultoria em TI</h3>
+        <p>Planejamento estratégico para impulsionar a transformação digital.</p>
+    </div>
+    </a>
+</div>
+
+    </section>
+
+    <!--CLIENTES-->
+<section id="clientes" class="section bg-darker">
+  
+  <h2 class="reveal">Clientes Atendidos</h2>
+
+  <div class="clientes-slider">
+    <div class="clientes-track">
+      <img src="imagens/cliente1.png" alt="Cliente 1">
+      <img src="imagens/cliente2.png" alt="Cliente 2">
+      <img src="imagens/cliente3.png" alt="Cliente 3">
+      <img src="imagens/cliente4.jpg" alt="Cliente 4">
+      <img src="imagens/cliente5.png" alt="Cliente 5">
+      <img src="imagens/cliente6.png" alt="Cliente 6">
+      <img src="imagens/cliente7.jpg" alt="Cliente 7">
+      <img src="imagens/cliente8.png" alt="Cliente 8">
+
+    <!-- repetição para loop -->
+    <img src="imagens/cliente1.png">
+    <img src="imagens/cliente2.png">
+    <img src="imagens/cliente3.png">
+    <img src="imagens/cliente4.jpg">
+    <img src="imagens/cliente5.png">
+    <img src="imagens/cliente6.png">
+    <img src="imagens/cliente7.jpg">
+    <img src="imagens/cliente8.png">
+    </div>
+  </div>
+</section>
+
+
+    <!-- Localização -->
+<section id="contato" class="section bg-darker">
+  <h2>Localização</h2>    
+    <div class="contato-mapa">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3696.029607743227!2d-51.394602125848486!3d-22.124846810391848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9493f3eccfa66c01%3A0x3776270f3b0a4fa6!2sLessa%20Tecnologia!5e0!3m2!1spt-BR!2sbr!4v1767872798225!5m2!1spt-BR!2sbr"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+
+    <div class="social-icons">
+
+     <a href="tel:+5518996616261" class="icon telefone" title="Ligar">
+      <i class="fas fa-phone"></i>
+     </a> 
+
+    <a href="https://www.instagram.com/lessatecnologia" target="_blank" class="icon instagram">
+      <i class="fab fa-instagram"></i>
+    </a> 
+
+
+    <a href="https://wa.me/5518996616261?text=Olá%20peguei%20o%20contato%20do%20Lessa%20Tecnologia%20no%20site%20e%20gostaria%20de%20mais%20informações" target="_blank" class="icon whatsapp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="https://wa.me/5518997530992?text=Olá%2C%20preciso%20de%20suporte%20técnico"
+   target="_blank"
+   class="icon suporte">
+  <i class="fas fa-headset"></i>
+</a>
+
+  </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 Lessa Tecnologia - Todos os direitos reservados.</p>
+    </footer>
+<!--
+Site desenvolvido por Lessa Tecnologia
+Autor: Luiz Gustavo Magalhães Pereira
+Ano: 2026
+-->
+
+</body>
+</html>
